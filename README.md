@@ -328,6 +328,7 @@ Please cite the paper when using this code. The final bibliographic information 
   journal={IEEE Transactions on Multimedia},
   year={2026},
   publisher={IEEE}
+}
 ```
 
 ---
