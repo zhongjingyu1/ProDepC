@@ -2,7 +2,7 @@
 
 Official PyTorch Implementation
 
-The article "Prototype-Based and Dependency-Aware Calibrated Multi-Label Logit Adjustment" has been accepted by **IEEE Transactions on Multimedia (TMM 2026)**.
+The article "[Prototype-Based and Dependency-Aware Calibrated Multi-Label Logit Adjustment](https://ieeexplore.ieee.org/document/11840132)" has been accepted by **IEEE Transactions on Multimedia (TMM 2026)**.
 
 > Jingyu Zhong, Ronghua Shang, Shasha Mao, Jie Feng
 
