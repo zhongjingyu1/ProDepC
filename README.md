@@ -2,7 +2,7 @@
 
 Official PyTorch Implementation
 
-The article "[Prototype-Based and Dependency-Aware Calibrated Multi-Label Logit Adjustment](https://ieeexplore.ieee.org/document/11840132)" has been accepted by **IEEE Transactions on Multimedia (TMM 2026)**.
+The article "[Prototype-Based and Dependency-Aware Calibrated Multi-Label Logit Adjustment for Long-Tailed Partial Multi-Label Classification](https://ieeexplore.ieee.org/document/11840132)" has been accepted by **IEEE Transactions on Multimedia (TMM 2026)**.
 
 > Jingyu Zhong, Ronghua Shang, Shasha Mao, Jie Feng
 
@@ -322,12 +322,12 @@ python test.py \
 Please cite the paper when using this code. The final bibliographic information can be updated after publication.
 
 ```bibtex
-@article{shang2026noise,
-  title={Noise-Resistant Candidate Label Generation Decomposition for Instance-Dependent Partial Multilabel Learning},
-  author={Shang, Ronghua and Zhong, Jingyu and Liu, Mengmeng and Feng, Jie},
-  journal={IEEE Transactions on Neural Networks and Learning Systems},
+@article{Zhong2026Prototype,
+  title={Prototype-Based and Dependency-Aware Calibrated Multi-Label Logit Adjustment for Long-Tailed Partial Multi-Label Classification},
+  author={Zhong, Jingyu and Shang, Ronghua and Mao, Shasha and Feng, Jie},
+  journal={IEEE Transactions on Multimedia},
   year={2026},
-  pages={1-15},
+  pages={1-13},
   publisher={IEEE}
 }
 ```
